@@ -160,6 +160,8 @@
             <li><a href="https://github.com/mpge/DomainGen">DomainGen</a> — dependency-free bulk domain availability checker using authoritative registry RDAP data, built for brand-naming sprints</li>
             <li><a href="https://github.com/mpge/code-per-day">code-per-day</a> — GitHub Action that generates beautiful SVG charts of your daily code additions and deletions</li>
             <li><a href="https://github.com/mpge/palettd">palettd</a> — node-based color palette generator with developer-friendly output (drop in your hex codes, get a cool image for your READMEs)</li>
+            <li><a href="https://github.com/mpge/penpot-git">penpot-git</a> — keeps Penpot designs in a Git repository, on a schedule or from a panel inside Penpot</li>
+            <li><a href="https://github.com/mpge/penpot-backup">penpot-backup</a> — encrypted backups for self-hosted Penpot, with SFTP, Git and downloads</li>
             <li><a href="https://github.com/mpge/git-lost-and-found-finder">git-lost-and-found-finder</a> — finds a lost file from git's lost-and-found</li>
         </ul></td>
     </tr>
