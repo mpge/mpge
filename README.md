@@ -220,6 +220,7 @@ I'm executing on a daily commit cadence throughout 2026.
 <p>
   <img src="https://img.shields.io/badge/Laravel-0A0A0A?style=flat-square&logo=laravel&logoColor=FF2D20" />
   <img src="https://img.shields.io/badge/PHP-0A0A0A?style=flat-square&logo=php&logoColor=777BB4" />
+  <img src="https://img.shields.io/badge/PHP-0A0A0A?style=flat-square&logo=go" />
   <img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python" />
   <img src="https://img.shields.io/badge/Django-0A0A0A?style=flat-square&logo=django" />
   <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript" />
