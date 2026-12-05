@@ -62,6 +62,7 @@
 - Workflow-native inventory movements and adjustments
 - Integration-first architecture with clean data contracts
 - Performance- and scale-aware by design
+- Public plugin: [Shopify](https://github.com/Inventoros/plugin-shopify), two-way product, stock and order sync
 
 ### Saddle
 
@@ -133,8 +134,14 @@
             <li><a href="https://github.com/escalated-dev/escalated-adonis">escalated-adonis</a> — full-featured AdonisJS v6 package, TypeScript-native with full type safety</li>
             <li><a href="https://github.com/escalated-dev/escalated-filament">escalated-filament</a> — Filament integration on top of escalated-laravel</li>
             <li><a href="https://github.com/escalated-dev/escalated-wordpress">escalated-wordpress</a> — WordPress port</li>
+            <li>More backends: <a href="https://github.com/escalated-dev/escalated-nestjs">NestJS</a>, <a href="https://github.com/escalated-dev/escalated-symfony">Symfony</a>, <a href="https://github.com/escalated-dev/escalated-phoenix">Phoenix</a>, <a href="https://github.com/escalated-dev/escalated-go">Go</a>, <a href="https://github.com/escalated-dev/escalated-dotnet">ASP.NET Core</a>, <a href="https://github.com/escalated-dev/escalated-spring">Spring Boot</a></li>
+            <li><a href="https://github.com/escalated-dev/escalated-browser-extension">escalated-browser-extension</a> — answer tickets from any tab in a Chrome side panel</li>
+            <li>Mobile: <a href="https://github.com/escalated-dev/escalated-react-native">React Native</a> and <a href="https://github.com/escalated-dev/escalated-flutter">Flutter</a> extensions</li>
+            <li><a href="https://github.com/escalated-dev/escalated-plugin-sdk">escalated-plugin-sdk</a> and <a href="https://github.com/escalated-dev/escalated-plugin-runtime">escalated-plugin-runtime</a> — build and host Escalated plugins</li>
+            <li><a href="https://github.com/escalated-dev/escalated-contract">escalated-contract</a> — the behaviour contract every backend must meet; <a href="https://github.com/escalated-dev/escalated-locale">escalated-locale</a> — shared translations</li>
             <li><a href="https://github.com/escalated-dev/escalated-docs">escalated-docs</a> — public product documentation for escalated.dev</li>
-            <li>Public plugins: <a href="https://github.com/escalated-dev/escalated-plugin-community">community</a>, <a href="https://github.com/escalated-dev/escalated-plugin-jira">jira</a>, <a href="https://github.com/escalated-dev/escalated-plugin-marketplace">marketplace</a>, <a href="https://github.com/escalated-dev/escalated-plugin-nps">nps</a></li>
+            <li>Public plugins: <a href="https://github.com/escalated-dev/escalated-plugin-community">community</a>, <a href="https://github.com/escalated-dev/escalated-plugin-jira">jira</a>, <a href="https://github.com/escalated-dev/escalated-plugin-marketplace">marketplace</a>, <a href="https://github.com/escalated-dev/escalated-plugin-nps">nps</a>, <a href="https://github.com/escalated-dev/escalated-plugin-slack">slack</a>, <a href="https://github.com/escalated-dev/escalated-plugin-web-widget">web widget</a></li>
+            <li>Import from <a href="https://github.com/escalated-dev/escalated-plugin-import-zendesk">Zendesk</a>, <a href="https://github.com/escalated-dev/escalated-plugin-import-freshdesk">Freshdesk</a>, <a href="https://github.com/escalated-dev/escalated-plugin-import-helpscout">Help Scout</a> and <a href="https://github.com/escalated-dev/escalated-plugin-import-intercom">Intercom</a></li>
         </ul></td>
     </tr>
     <tr>
@@ -143,6 +150,10 @@
             <li><a href="https://github.com/mpge/ctrlr">ctrlr</a> — control your AI agents like a game controller; a local-first multi-agent orchestrator driven by a USB gamepad</li>
             <li><a href="https://github.com/mpge/look-for-work-claude">look-for-work-claude</a> — proactive codebase analysis plugin for Claude Code that dispatches parallel agents to surface high-impact improvements</li>
             <li><a href="https://github.com/mpge/look-for-work-codex">look-for-work-codex</a> — same idea, ported to Codex CLI</li>
+            <li><a href="https://github.com/mpge/altim">Altim</a> — a local-first desktop monitor for AI coding agent usage</li>
+            <li><a href="https://github.com/mpge/agent-tab-manager">agent-tab-manager</a> — Chrome extension that finds the tabs AI browser agents leave behind and cleans them up, without touching yours</li>
+            <li><a href="https://github.com/mpge/actuallyreadme">actuallyreadme</a> — Claude Code and Codex skill that turns a README into something people actually read</li>
+            <li><a href="https://github.com/mpge/laravel-choose">laravel-choose</a> — Claude Code and Codex skill that picks Laravel PHP, Go or Rust for a project from its real requirements</li>
         </ul></td>
     </tr>
     <tr>
@@ -150,8 +161,25 @@
         <td><ul>
             <li><a href="https://github.com/mpge/govel">govel</a> — Go-powered task execution for Laravel; run high-performance jobs as if they were native</li>
             <li><a href="https://github.com/mpge/govel-monitor">govel-monitor</a> — real-time task monitoring dashboard for Govel</li>
+            <li><a href="https://github.com/mpge/laravel-openid-provider">laravel-openid-provider</a> — a small, spec-compliant OpenID Connect provider for Laravel, built on Passport</li>
+            <li><a href="https://github.com/mpge/toxiproxy-php">toxiproxy-php</a> — Toxiproxy for PHP: break Redis, MySQL and HTTP dependencies on purpose and see what your app does</li>
+            <li><a href="https://github.com/InertiaThemes/InertiaThemes">InertiaThemes</a> — theming and block system for Laravel/Inertia apps, for Vue, React and Svelte</li>
             <li><a href="https://github.com/mpge/tend">tend</a> — personal task &amp; habit manager with two-lane tasks, habit streaks and daily insights (Laravel + Inertia + Vue)</li>
             <li><a href="https://github.com/mpge/PHP-Country-Block">PHP-Country-Block</a> — block or allow web traffic by country; six geolocation providers (IP2Location, MaxMind, Cloudflare, ipinfo and more) behind one interface, with fallback chaining, PSR-16 caching and trusted-proxy handling</li>
+        </ul></td>
+    </tr>
+    <tr>
+        <td>Rust &amp; Go</td>
+        <td><ul>
+            <li><a href="https://github.com/mpge/realm">Realm</a> — a Rust game engine for Laravel Rust apps: fixed-tick multiplayer, typed actions, character persistence and headless tests (<a href="https://github.com/mpge/realm-examples">example games</a>)</li>
+            <li><a href="https://github.com/breeso/bree">Bree</a> — business rules in Luau, type checked and tested when your Rust or <a href="https://github.com/breeso/bree-go">Go</a> app builds</li>
+            <li><a href="https://github.com/O-Schema/oschema">oschema</a> — spec-driven ingestion engine in Go that maps webhooks and API payloads into one schema</li>
+        </ul></td>
+    </tr>
+    <tr>
+        <td>3D</td>
+        <td><ul>
+            <li>Sculptary, version control and collaboration for 3D: <a href="https://github.com/Sculptary/cli">sculpt CLI</a>, <a href="https://github.com/Sculptary/blender">Blender add-on</a>, <a href="https://github.com/Sculptary/sdk-typescript">TypeScript</a> and <a href="https://github.com/Sculptary/sdk-python">Python</a> SDKs</li>
         </ul></td>
     </tr>
     <tr>
@@ -178,6 +206,8 @@
         <td><ul>
             <li><a href="https://github.com/mpge/awesome-support">awesome-support</a> — a curated list of customer and IT support software (paid, free, and open source)</li>
             <li><a href="https://github.com/mpge/DesignReads">DesignReads</a> — collected articles on design and best practices</li>
+            <li><a href="https://github.com/XYOca/laws-lois-markdown">laws-lois-markdown</a> — Canada's federal Acts and regulations, converted to readable Markdown</li>
+            <li><a href="https://github.com/mpge/barkscript">BarkScript</a> — a programming language written in dog commands that compiles to readable JavaScript</li>
             <li><a href="https://github.com/mpge/ASeniorDevelopersThoughtsOnVibeCoding">A senior developer's thoughts on vibe coding</a></li>
         </ul></td>
     </tr>
