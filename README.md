@@ -152,7 +152,7 @@
             <li><a href="https://github.com/mpge/look-for-work-codex">look-for-work-codex</a> — same idea, ported to Codex CLI</li>
             <li><a href="https://github.com/mpge/altim">Altim</a> — a local-first desktop monitor for AI coding agent usage</li>
             <li><a href="https://github.com/mpge/agent-tab-manager">agent-tab-manager</a> — Chrome extension that finds the tabs AI browser agents leave behind and cleans them up, without touching yours</li>
-            <li><a href="https://github.com/mpge/actuallyreadme">actuallyreadme</a> — Claude Code and Codex skill that turns a README into something people actually read</li>
+            <li><a href="https://github.com/mpge/actuallyreadme">actuallyreadme</a> — Claude Code and Codex skill that turns a README into something people actually read (<a href="https://actuallyreadme.com">actuallyreadme.com</a>)</li>
             <li><a href="https://github.com/mpge/laravel-choose">laravel-choose</a> — Claude Code and Codex skill that picks Laravel PHP, Go or Rust for a project from its real requirements</li>
         </ul></td>
     </tr>
@@ -171,8 +171,8 @@
     <tr>
         <td>Rust &amp; Go</td>
         <td><ul>
-            <li><a href="https://github.com/mpge/realm">Realm</a> — a Rust game engine for Laravel Rust apps: fixed-tick multiplayer, typed actions, character persistence and headless tests (<a href="https://github.com/mpge/realm-examples">example games</a>)</li>
-            <li><a href="https://github.com/breeso/bree">Bree</a> — business rules in Luau, type checked and tested when your Rust or <a href="https://github.com/breeso/bree-go">Go</a> app builds</li>
+            <li><a href="https://github.com/mpge/realm">Realm</a> — a Rust game engine for Laravel Rust apps: fixed-tick multiplayer, typed actions, character persistence and headless tests (<a href="https://realm.mpge.dev">realm.mpge.dev</a>, <a href="https://github.com/mpge/realm-examples">example games</a>)</li>
+            <li><a href="https://github.com/breeso/bree">Bree</a> — business rules in Luau, type checked and tested when your Rust or <a href="https://github.com/breeso/bree-go">Go</a> app builds (<a href="https://bree.so">bree.so</a>)</li>
             <li><a href="https://github.com/O-Schema/oschema">oschema</a> — spec-driven ingestion engine in Go that maps webhooks and API payloads into one schema</li>
         </ul></td>
     </tr>
