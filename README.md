@@ -119,6 +119,24 @@
 - **Fault injection, clock control, request log** rate limits on demand, subscriptions aged into dunning, and a record of what your code actually sent
 - **Headless mode** drops into a Docker Compose or CI setup you already have, without bringing an environment of its own
 
+### Bree
+
+<p>
+  <a href="https://bree.so">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/bree-dark.svg">
+      <img src="./assets/logos/bree-light.svg" alt="Bree" height="56">
+    </picture>
+  </a>
+</p>
+
+**[Bree](https://github.com/breeso/bree)** is open-source business rules in Luau, type checked and tested when your Rust or [Go](https://github.com/breeso/bree-go) application builds. A rule is a Luau file with its own input and output types. If it has a typo, returns the wrong shape or fails a test, `cargo build` or `go generate` fails and names the file and line.
+
+- **Typed on both sides** Rust structs and enums, or Go types, generated from each rule's input and output
+- **Tests beside the rule** they run on every build and every time an application loads the rules
+- **In your process** no server and no network hop, each call in a fresh sandbox with no files, network or clock
+- **Git is the history** rules live in your repository, review is a pull request, and every decision records which source made it
+
 ---
 
 ## Areas of interest
@@ -172,7 +190,6 @@
         <td>Rust &amp; Go</td>
         <td><ul>
             <li><a href="https://github.com/mpge/realm">Realm</a> — a Rust game engine for Laravel Rust apps: fixed-tick multiplayer, typed actions, character persistence and headless tests (<a href="https://realm.mpge.dev">realm.mpge.dev</a>, <a href="https://github.com/mpge/realm-examples">example games</a>)</li>
-            <li><a href="https://github.com/breeso/bree">Bree</a> — business rules in Luau, type checked and tested when your Rust or <a href="https://github.com/breeso/bree-go">Go</a> app builds (<a href="https://bree.so">bree.so</a>)</li>
             <li><a href="https://github.com/O-Schema/oschema">oschema</a> — spec-driven ingestion engine in Go that maps webhooks and API payloads into one schema</li>
         </ul></td>
     </tr>
