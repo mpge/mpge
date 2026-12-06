@@ -168,7 +168,7 @@
             <li><a href="https://github.com/mpge/ctrlr">ctrlr</a> — control your AI agents like a game controller; a local-first multi-agent orchestrator driven by a USB gamepad</li>
             <li><a href="https://github.com/mpge/look-for-work-claude">look-for-work-claude</a> — proactive codebase analysis plugin for Claude Code that dispatches parallel agents to surface high-impact improvements</li>
             <li><a href="https://github.com/mpge/look-for-work-codex">look-for-work-codex</a> — same idea, ported to Codex CLI</li>
-            <li><a href="https://github.com/mpge/altim">Altim</a> — a local-first desktop monitor for AI coding agent usage</li>
+            <li><a href="https://github.com/mpge/altim">Altim</a> — a local-first desktop monitor for AI coding agent usage (<a href="https://altim.dev">altim.dev</a>)</li>
             <li><a href="https://github.com/mpge/agent-tab-manager">agent-tab-manager</a> — Chrome extension that finds the tabs AI browser agents leave behind and cleans them up, without touching yours</li>
             <li><a href="https://github.com/mpge/actuallyreadme">actuallyreadme</a> — Claude Code and Codex skill that turns a README into something people actually read (<a href="https://actuallyreadme.com">actuallyreadme.com</a>)</li>
             <li><a href="https://github.com/mpge/laravel-choose">laravel-choose</a> — Claude Code and Codex skill that picks Laravel PHP, Go or Rust for a project from its real requirements</li>
