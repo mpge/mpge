@@ -184,7 +184,7 @@
     <tr>
         <td>AI Agent Tooling</td>
         <td><ul>
-            <li><a href="https://github.com/mpge/ctrlr">ctrlr</a> — control your AI agents like a game controller; a local-first multi-agent orchestrator driven by a USB gamepad</li>
+            <li><a href="https://github.com/mpge/ctrlr">ctrlr</a> — control your AI agents like a game controller; a local-first multi-agent orchestrator driven by a USB gamepad (<a href="https://ctrlr.co">ctrlr.co</a>)</li>
             <li><a href="https://github.com/mpge/look-for-work-claude">look-for-work-claude</a> — proactive codebase analysis plugin for Claude Code that dispatches parallel agents to surface high-impact improvements</li>
             <li><a href="https://github.com/mpge/look-for-work-codex">look-for-work-codex</a> — same idea, ported to Codex CLI</li>
             <li><a href="https://github.com/mpge/agent-tab-manager">agent-tab-manager</a> — Chrome extension that finds the tabs AI browser agents leave behind and cleans them up, without touching yours</li>
