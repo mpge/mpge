@@ -137,6 +137,25 @@
 - **In your process** no server and no network hop, each call in a fresh sandbox with no files, network or clock
 - **Git is the history** rules live in your repository, review is a pull request, and every decision records which source made it
 
+### Altim
+
+<p align="center">
+  <a href="https://altim.dev">
+    <picture>
+      <!-- altim-white = white mark for dark mode; altim-ink = dark mark for light mode -->
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/altim-white.png">
+      <img src="./assets/logos/altim-ink.png" alt="Altim" height="96">
+    </picture>
+  </a>
+</p>
+
+**[Altim](https://github.com/mpge/altim)** is a local-first desktop monitor for AI coding agent usage. It sits in the tray on Windows, the menu bar on macOS or the status area on Linux, and shows session and weekly usage against each provider's limits, the time to the next reset, and whether an agent is working right now. Downloads for all three are at [altim.dev](https://altim.dev).
+
+- **Never invents a number** a figure that cannot be read reliably shows as unavailable, kept distinct from zero, and every figure traces to a documented local source
+- **Claude Code, Codex and Gemini CLI** read from each tool's own files on your machine, with Cursor and GitHub Copilot planned
+- **Local history** 24 hours, 7 days, 30 days, and a year as a calendar with one square per day per provider
+- **Nothing leaves the machine** prompts, code, conversations, commands and filenames stay local; its one request is a daily check for a newer version, and that can be switched off
+
 ---
 
 ## Areas of interest
@@ -168,7 +187,6 @@
             <li><a href="https://github.com/mpge/ctrlr">ctrlr</a> — control your AI agents like a game controller; a local-first multi-agent orchestrator driven by a USB gamepad</li>
             <li><a href="https://github.com/mpge/look-for-work-claude">look-for-work-claude</a> — proactive codebase analysis plugin for Claude Code that dispatches parallel agents to surface high-impact improvements</li>
             <li><a href="https://github.com/mpge/look-for-work-codex">look-for-work-codex</a> — same idea, ported to Codex CLI</li>
-            <li><a href="https://github.com/mpge/altim">Altim</a> — a local-first desktop monitor for AI coding agent usage (<a href="https://altim.dev">altim.dev</a>)</li>
             <li><a href="https://github.com/mpge/agent-tab-manager">agent-tab-manager</a> — Chrome extension that finds the tabs AI browser agents leave behind and cleans them up, without touching yours</li>
             <li><a href="https://github.com/mpge/actuallyreadme">actuallyreadme</a> — Claude Code and Codex skill that turns a README into something people actually read (<a href="https://actuallyreadme.com">actuallyreadme.com</a>)</li>
             <li><a href="https://github.com/mpge/laravel-choose">laravel-choose</a> — Claude Code and Codex skill that picks Laravel PHP, Go or Rust for a project from its real requirements</li>
