@@ -139,7 +139,7 @@
 
 ### Altim
 
-<p align="center">
+<p>
   <a href="https://altim.dev">
     <picture>
       <!-- altim-white = white mark for dark mode; altim-ink = dark mark for light mode -->
