@@ -252,7 +252,7 @@
 
 ## ✅ 2026 Daily Commit Mission
 
-I'm executing on a daily commit cadence throughout 2026.
+I contributed on all 365 days of 2026.
 
 <p align="center">
   <img align="center" src="https://ghchart.rshah.org/006AFF/mpge" alt="mpge's contribution graph" />
@@ -310,6 +310,12 @@ Always open to collaboration, partnerships, and ambitious builds.
 <p align="center">
   <a href="http://matthewpg.com" target="_blank">
     <img src="https://img.shields.io/badge/View%20my%20site-matthewpg.com-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="View my site - matthewpg.com" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mpge?from=2026-01-01&amp;to=2026-12-31">
+    <img src="./activity/yearly.svg" width="800" alt="2026 — 45,000 GitHub contributions, 9,626 public commits and 365 of 365 days active. Monthly public commits from January to December." />
   </a>
 </p>
 

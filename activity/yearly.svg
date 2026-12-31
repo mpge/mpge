@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168"
+     viewBox="0 0 800 168" role="img" aria-labelledby="title desc">
+  <title id="title">Yearly GitHub activity</title>
+  <desc id="desc">Public commits by month from January to December.
+    Contributions include all activity shown on the public calendar.</desc>
+  <defs>
+    <linearGradient id="night">
+      <stop stop-color="#102951"/><stop offset=".5" stop-color="#0b1528"/>
+      <stop offset="1" stop-color="#091221"/>
+    </linearGradient>
+    <linearGradient id="ice" x2=".8" y2="1">
+      <stop stop-color="#adf6ff"/><stop offset="1" stop-color="#579aff"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="0" y2="1">
+      <stop stop-color="#7be7ff"/><stop offset="1" stop-color="#3976fb"/>
+    </linearGradient>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r=".9" fill="#86baff" opacity=".15"/>
+    </pattern>
+  </defs>
+  <g transform="translate(0 0)" font-family="Segoe UI, Arial, sans-serif">
+    <rect x="1" y="1" width="798" height="162" rx="18" fill="url(#night)" stroke="#28436b"/>
+    <rect x="2" y="2" width="227" height="160" rx="17" fill="url(#dots)"/>
+    <text x="115" y="95" text-anchor="middle" fill="url(#ice)" font-family="Arial, sans-serif"
+          font-size="74" letter-spacing="-4" font-weight="900">2026</text>
+    <text x="115" y="124" text-anchor="middle" fill="#bed8fe" font-size="15"
+          font-weight="600">365 / 365 days active</text>
+    <path d="M232 34V130 M504 34V130" stroke="#304564"/>
+    <text x="368" y="95" text-anchor="middle" fill="#f7fbff" font-family="Arial, sans-serif"
+          font-size="66" font-weight="900" letter-spacing="-2">45,000</text>
+    <text x="368" y="124" text-anchor="middle" fill="#afc5e4" font-size="14"
+          letter-spacing="2" font-weight="600">CONTRIBUTIONS</text>
+    <text x="536" y="40" fill="#f7fbff" font-size="22" font-weight="700">9,626<tspan
+          dx="8" fill="#afc5e4" font-size="15" font-weight="500">public commits</tspan></text>
+    <path d="M536 115H765" stroke="#344861"/>
+    <rect x="538" y="112" width="14" height="2" rx="2" fill="url(#blue)"><title>January 2026 · 51 public commits</title></rect>
+    <text x="545" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">J</text>
+    <rect x="557" y="100" width="14" height="14" rx="2" fill="url(#blue)"><title>February 2026 · 492 public commits</title></rect>
+    <text x="564" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">F</text>
+    <rect x="576" y="108" width="14" height="6" rx="2" fill="url(#blue)"><title>March 2026 · 199 public commits</title></rect>
+    <text x="583" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">M</text>
+    <rect x="595" y="91" width="14" height="23" rx="2" fill="url(#blue)"><title>April 2026 · 775 public commits</title></rect>
+    <text x="602" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">A</text>
+    <rect x="614" y="105" width="14" height="9" rx="2" fill="url(#blue)"><title>May 2026 · 313 public commits</title></rect>
+    <text x="621" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">M</text>
+    <rect x="633" y="98" width="14" height="16" rx="2" fill="url(#blue)"><title>June 2026 · 557 public commits</title></rect>
+    <text x="640" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">J</text>
+    <rect x="652" y="109" width="14" height="5" rx="2" fill="url(#blue)"><title>July 2026 · 170 public commits</title></rect>
+    <text x="659" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">J</text>
+    <rect x="671" y="96" width="14" height="18" rx="2" fill="url(#blue)"><title>August 2026 · 620 public commits</title></rect>
+    <text x="678" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">A</text>
+    <rect x="690" y="58" width="14" height="56" rx="2" fill="url(#blue)"><title>September 2026 · 1,903 public commits</title></rect>
+    <text x="697" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">S</text>
+    <rect x="709" y="56" width="14" height="58" rx="2" fill="url(#blue)"><title>October 2026 · 1,968 public commits</title></rect>
+    <text x="716" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">O</text>
+    <rect x="728" y="70" width="14" height="44" rx="2" fill="url(#blue)"><title>November 2026 · 1,496 public commits</title></rect>
+    <text x="735" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">N</text>
+    <rect x="747" y="82" width="14" height="32" rx="2" fill="url(#blue)"><title>December 2026 · 1,082 public commits</title></rect>
+    <text x="754" y="133" text-anchor="middle" font-size="11" fill="#a5b9d4">D</text>
+  </g>
+</svg>
