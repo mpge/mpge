@@ -1,0 +1,47 @@
+name: Annual GitHub activity
+
+on:
+  schedule:
+    # Allow the final calendar day to settle before recording a year.
+    - cron: "17 12 3 1 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: annual-activity
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the profile
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check out the annual chart generator
+        uses: actions/checkout@v4
+        with:
+          repository: mpge/.github
+          ref: 97c386b5ef506c11bfa528f5172c9c70cda9427c
+          path: .annual-tools
+          persist-credentials: false
+      - name: Check the renderer
+        run: python -B -m unittest discover -s .annual-tools/tools/annual-commits
+      - name: Add missing completed years and render the chart
+        env:
+          GH_TOKEN: ${{ secrets.CPD_TOKEN || github.token }}
+        run: python -B .annual-tools/tools/annual-commits/annual.py
+      - name: Publish updated activity
+        run: |
+          git add -- activity/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh annual GitHub activity"
+          git pull --rebase origin main
+          git push origin HEAD:main
