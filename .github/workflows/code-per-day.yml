@@ -23,6 +23,7 @@ jobs:
           github_token: ${{ secrets.CPD_TOKEN }}
           theme: dark
           period: "30"
+          timezone: America/Toronto
           output_path: ./code-per-day
           image_types: "code,commits"
           all_themes: "true"
