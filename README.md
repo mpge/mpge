@@ -250,9 +250,9 @@
 
 ---
 
-## ✅ 2026 Daily Commit Mission
+## ✅ 2027 Daily Commit Mission
 
-I contributed on all 365 days of 2026.
+I contributed on all 365 days of 2026. Doing the same for 2027.
 
 <p align="center">
   <img align="center" src="https://ghchart.rshah.org/006AFF/mpge" alt="mpge's contribution graph" />
